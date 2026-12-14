@@ -2,6 +2,11 @@
 
 Injects controllable fake updates into the **Settings > Windows Update** page by proxying `MusUpdateHandlers.dll` and patching 3 ISettingItem COM vtable slots (`get_Description`, `get_IsUpdating`, `GetProperty`). The fake entry displays arbitrary text, status, and triggers payload download + execution on button click.
 
+## POC
+https://x.com/papadelospapas_/status/2132105044925276399/video/1
+
+![image](https://pbs.twimg.com/media/HZRYJ25XsAAfuct?format=jpg&name=large)
+
 ## Requirements
 
 - Local Administrator on the target machine
