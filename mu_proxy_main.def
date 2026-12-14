@@ -1,0 +1,4 @@
+LIBRARY MusUpdateHandlers
+EXPORTS
+    GetSetting PRIVATE
+    DllCanUnloadNow PRIVATE
